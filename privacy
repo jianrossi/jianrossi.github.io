@@ -1,0 +1,42 @@
+Privacy Policy
+
+Privacy Policy for R8ssi
+Effective Date: 6/28/2026
+
+This Privacy Policy explains what information [Bot Name] collects and how it is used.
+
+Information Collected
+The bot may collect and process the following Discord data when needed for its features:
+
+Discord user IDs
+Discord server IDs
+Channel IDs
+Role IDs
+Command usage
+Message content only when required for a bot feature
+
+How Information Is Used
+Collected information is used only to operate bot features, respond to commands, store settings, provide moderation or utility functions, and improve reliability.
+
+Data Storage
+Some data may be stored in a database or configuration file, such as server settings, user preferences, command logs, or moderation records. Data is kept only as long as needed for the bot’s functionality.
+
+Data Sharing
+Data is not sold. Data is not shared with third parties except when required by law, required to operate hosting/database services, or necessary to protect the bot, its users, or Discord communities.
+
+Message Content
+If the bot uses message content, it only processes message content for the features that require it. Message content is not used for advertising or sold to third parties.
+
+Data Removal
+Server owners or users may request deletion of stored data by contacting: [email/contact method].
+
+Security
+Reasonable steps are taken to protect stored data, but no system can be guaranteed to be completely secure.
+
+Changes
+This Privacy Policy may be updated from time to time. Continued use of the bot means you accept the updated policy.
+
+Contact
+For privacy questions or data deletion requests, contact: [email/contact method].
+
+Replace the bracketed parts, publish each as a public page, then paste those two URLs into the Discord Developer Portal fields.
